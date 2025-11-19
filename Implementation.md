@@ -3,20 +3,20 @@
 
 ### Clone the repository:
 
-**git clone https://github.com/your-username/jeopardy-game.git**
+_**git clone https://github.com/your-username/jeopardy-game.git**_
 
 ### Navigate to the project directory: 
 
-**cd jeopardy-game**
+_**cd jeopardy-game**_
 
 ### Build the project using Maven:
 
-**mvn clean install**
+_**mvn clean install**_
 
 
 ### Run the game:
 
-**mvn exec:java**
+_**mvn exec:java**_
 
 ## File Format Details:
 
