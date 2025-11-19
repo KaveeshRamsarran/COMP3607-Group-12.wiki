@@ -43,10 +43,10 @@ The system defines small, specific interfaces. For instance, the Scorable interf
 
 High-level modules (like GameController) depend on abstractions (interfaces) like QuestionLoader rather than concrete implementations (CSVLoader, JSONLoader), making it easier to switch between different data formats without affecting the main logic.
 
-# Class Diagram
+## Class Diagram
 ## Description:
 The class diagram illustrates the structure of the application, showing how classes like GameController, Player, Question, ScoreManager, and FileLoader interact. Key relationships such as inheritance, associations, and dependencies are depicted, highlighting the design patterns implemented in the system.
-<img width="4778" height="650" alt="Untitled diagram-2025-11-19-210427" src="https://github.com/user-attachments/assets/f821aeec-d6bd-4190-850d-28dd9e64fe6e" />
+<img width="4778" height="600" alt="Untitled diagram-2025-11-19-210427" src="https://github.com/user-attachments/assets/f821aeec-d6bd-4190-850d-28dd9e64fe6e" />
 ## Explanation of the Diagram:
 
 GameController: The central class that handles the game flow, controls turns, updates scores, and generates reports/logs.
