@@ -277,3 +277,90 @@ Turn 2 - Player: Bob (Score: 0)
 - **JAXB** (XML parsing)
 - **Apache PDFBox** (PDF report generation)
 - **Apache POI** (DOCX report generation)
+
+## 🎯 Understanding the Output
+
+### Generated Files
+
+After playing a game, you'll find these files:
+
+**1. Summary Report** (`src/main/resources/reports/`)
+- `game_report.txt` - Plain text format
+- `game_report.pdf` - PDF format
+- `game_report.docx` - Microsoft Word format
+
+**Report Contents:**
+```
+=== JEOPARDY GAME SUMMARY REPORT ===
+Generated: 2025-11-20 15:30:45
+
+FINAL SCORES (Ranked):
+1. Alice - 600 points
+2. Bob - 400 points
+
+PLAYER DETAILS:
+
+Player: Alice (Final Score: 600)
+--------------------------------------------------
+Turn 1: Variables - 200 points
+  Q: What is a variable in programming?
+  A: B (Correct)
+  Points: +200 | Total: 200
+
+Turn 2: Control Structures - 300 points
+  Q: What is a for loop?
+  A: C (Correct)
+  Points: +300 | Total: 500
+[... more turns ...]
+```
+
+**2. Process Mining Event Log** (`src/main/resources/reports/game_event_log.csv`)
+
+CSV format with columns:
+```csv
+Case_ID,Player_ID,Activity,Timestamp,Category,Question_Value,Answer_Given,Result,Score_After_Play
+GAME_001,PLAYER_001,Start Game,2025-11-20T15:30:00,,,,,0
+GAME_001,PLAYER_001,Load File,2025-11-20T15:30:05,,,,,0
+GAME_001,PLAYER_001,Select Player Count,2025-11-20T15:30:10,,,,,0
+GAME_001,PLAYER_001,Enter Player Name,2025-11-20T15:30:15,,,,,0
+GAME_001,PLAYER_001,Select Category,2025-11-20T15:30:20,Variables,,,0
+GAME_001,PLAYER_001,Select Question,2025-11-20T15:30:25,Variables,200,,0
+GAME_001,PLAYER_001,Answer Question,2025-11-20T15:30:30,Variables,200,B,Correct,200
+```
+
+## 🔧 Troubleshooting
+
+### Common Issues
+
+**Issue 1: "java: error: release version 11 not supported"**
+```bash
+# Solution: Install Java 11 or higher
+# Check your Java version
+java -version
+```
+
+**Issue 2: "mvn: command not found"**
+```bash
+# Solution: Install Maven or add to PATH
+# Windows: Add Maven bin folder to PATH environment variable
+# Linux/Mac: export PATH=$PATH:/path/to/maven/bin
+```
+
+**Issue 3: "BUILD FAILURE" during mvn test**
+```bash
+# Solution: Clean and rebuild
+mvn clean install -U
+```
+
+**Issue 4: File not found when loading questions**
+```bash
+# Solution: Use absolute or relative path
+# Absolute: C:/Users/YourName/COMP3607-Group-12/jeopardyproject/src/main/resources/data/sample_game_JSON.json
+# Relative: src/main/resources/data/sample_game_JSON.json
+```
+
+**Issue 5: "NoClassDefFoundError" when running**
+```bash
+# Solution: Use Maven to run (includes all dependencies)
+mvn exec:java '-Dexec.mainClass=com.comp3607.JeopardyApp'
+```
