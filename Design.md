@@ -1,48 +1,33 @@
 # 2. Design
-## Design Patterns:
+## Design Patterns Implemented
+### 1. Factory Pattern
+Class: FileParserFactory
+Purpose: Creates appropriate file parser based on file type
+Benefit: Encapsulates object creation and allows easy extension
+### 2. Strategy Pattern
+Classes: CategoryStrategy, VariableStrategy, ControlStructureStrategy
+Purpose: Different validation/scoring algorithms for different question categories
+Benefit: Flexible behavior selection at runtime
+### 3. Singleton Pattern
+Class: ProcessLog
+Purpose: Single instance for centralized event logging
+Benefit: Consistent logging across the application
+### 4. Template Method Pattern
+Class: ReportGenerator
+Purpose: Common report structure with format-specific implementations
+Benefit: Code reuse and consistent report structure
 
-We have used three key design patterns in the development of this project:
+See [DESIGN_PATTERNS.md](https://github.com/KaveeshRamsarran/COMP3607-Group-12/blob/main/DESIGN_PATTERNS.md) for detailed documentation.
 
-### Factory Pattern:
+## SOLID Principles
+All five SOLID principles are implemented:
 
-Used for creating different types of questions (e.g., multiple-choice, true/false) based on the data loaded from various file formats (CSV, JSON, XML).
-
-Justification: It helps in abstracting the logic of question creation, making the system extensible to support additional question types in the future without altering existing code.
-
-### Observer Pattern:
-
-Applied for dynamically updating player scores based on game actions. The ScoreManager class observes changes in the game's state and updates the score accordingly.
-
-Justification: This pattern ensures that multiple parts of the application are notified and updated when scores change, promoting loose coupling between the gameplay and score management.
-
-### Strategy Pattern:
-
-Used for different question evaluation strategies. Depending on the type of question, the evaluation strategy is dynamically selected.
-
-Justification: The Strategy pattern makes the game flexible to accommodate changes in the way questions are evaluated without modifying the core game logic.
-
-## SOLID Principles:
-
-### Single Responsibility Principle (SRP):
-
-Classes are responsible for only one functionality. For example, the GameController handles the game flow, while FileLoader is only responsible for loading game data from the file.
-
-### Open/Closed Principle (OCP):
-
-The system is open for extension but closed for modification. New features like additional question types or new file formats can be added without altering existing code.
-
-### Liskov Substitution Principle (LSP):
-
-Derived classes (e.g., specific types of questions) can be substituted for their base class (Question) without affecting the functionality.
-
-### Interface Segregation Principle (ISP):
-
-The system defines small, specific interfaces. For instance, the Scorable interface is implemented by all classes that need to manage scores, ensuring only relevant methods are exposed to each class.
-
-### Dependency Inversion Principle (DIP):
-
-High-level modules (like GameController) depend on abstractions (interfaces) like QuestionLoader rather than concrete implementations (CSVLoader, JSONLoader), making it easier to switch between different data formats without affecting the main logic.
-
+### Single Responsibility Principle (SRP): Each class has one clear responsibility
+### Open/Closed Principle (OCP): Extensions through interfaces without modification
+### Liskov Substitution Principle (LSP): Implementations are interchangeable
+### Interface Segregation Principle (ISP): Focused, minimal interfaces
+### Dependency Inversion Principle (DIP): Dependencies on abstractions
+See [SOLID_PRINCIPLES.md](https://github.com/KaveeshRamsarran/COMP3607-Group-12/blob/main/SOLID_PRINCIPLES.md) for detailed explanations.
 # 3. Class Diagram
 ## Description:
 The class diagram illustrates the structure of the application, showing how classes like GameController, Player, Question, ScoreManager, and FileLoader interact. Key relationships such as inheritance, associations, and dependencies are depicted, highlighting the design patterns implemented in the system.
