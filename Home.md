@@ -2,8 +2,11 @@
 ## Introduction
 
 Team:
-Kaveesh Ramsarran,
-Samuel Soman,
+
+Kaveesh Ramsarran
+
+Samuel Soman
+
 Adrian Sooknanan
 
 ## Project Scope
