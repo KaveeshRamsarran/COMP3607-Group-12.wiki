@@ -34,29 +34,77 @@ See [SOLID_PRINCIPLES.md](https://github.com/KaveeshRamsarran/COMP3607-Group-12/
 The class diagram illustrates the structure of the application, showing how classes like GameController, Player, Question, ScoreManager, and FileLoader interact. Key relationships such as inheritance, associations, and dependencies are depicted, highlighting the design patterns implemented in the system.
 [Class Diagram](https://github.com/KaveeshRamsarran/COMP3607-Group-12/blob/main/Class%20Diagram.png)
 <img width="9007" height="550" alt="Class Diagram" src="https://github.com/user-attachments/assets/d83e8aff-e9f9-48e1-90de-25c1a323c590" />
+# Class Diagram Explanation
 
-## Explanation of the Diagram:
+This class diagram represents the structure of a **Multi-Player Jeopardy Game** in Java, demonstrating various **design patterns** for organizing the game components.
 
-GameController: The central class that handles the game flow, controls turns, updates scores, and generates reports/logs.
+## Key Components and Their Roles:
 
-Player: Represents each player with attributes like playerID, playerName, and score, and methods for selecting categories and answering questions.
+### 1. **JeopardyApp**
+- **Role**: Main controller of the game. It manages the game flow, including starting the game, setting up players, and generating reports.
+- **Design Patterns**:
+  - **Facade Pattern**: Simplifies interaction with the game by providing a simple interface to start and manage the game.
 
-Question: Contains attributes like category, value, questionText, and methods to evaluate answers and check correctness.
+### 2. **Game**
+- **Role**: Manages the game state, players, and questions. It controls the game logic and generates reports and logs.
+- **Design Patterns**:
+  - **Singleton Pattern**: Ensures only one `ProcessLog` instance exists to track all game events.
+  - **Strategy Pattern**: Chooses different ways to validate answers and calculate points based on the category (e.g., `VariableStrategy` for one category, `ControlStructureStrategy` for another).
+  - **Factory Pattern**: Creates file parsers (CSV, JSON, XML) based on the input file type.
 
-FileLoader: Responsible for loading game data from CSV, JSON, or XML files.
+### 3. **Player**
+- **Role**: Represents a player, stores their name, score, and turn history.
+- **Design Patterns**:
+  - **Composite Pattern**: A player has a list of `TurnRecord` objects, representing their turn history.
 
-ScoreManager: Manages the score updates for players during the game.
+### 4. **TurnRecord**
+- **Role**: Stores details of a player's turn, including the question, answer, and score.
+- **Design Patterns**:
+  - **Memento Pattern**: Saves the state of a player's turn to be recorded or restored later.
 
-ReportGenerator: Generates a game summary report at the end of the session.
+### 5. **Question**
+- **Role**: Represents a single question in the game with its category, value, and correct answer.
+- **Design Patterns**:
+  - **Prototype Pattern**: Creates copies of questions if needed.
 
-ProcessMiningLogger: Logs every event during gameplay for process mining analysis.
+### 6. **QuestionFactory**
+- **Role**: Creates new `Question` objects.
+- **Design Patterns**:
+  - **Factory Pattern**: Responsible for creating `Question` objects.
 
-## Key Relationships:
+### 7. **ProcessLog**
+- **Role**: Logs all actions taken during the game (e.g., answering questions, updating scores).
+- **Design Patterns**:
+  - **Singleton Pattern**: Ensures only one instance exists for logging purposes.
 
-GameController controls the flow and interaction between Player, Question, ScoreManager, ReportGenerator, and ProcessMiningLogger.
+### 8. **ReportGenerator**
+- **Role**: Generates reports (TXT, PDF, DOCX) with the final game summary.
+- **Design Patterns**:
+  - **Template Method Pattern**: Defines the overall structure of the report, with specific methods to generate reports in different formats.
 
-Player interacts with Question to select and answer them, and ScoreManager to update and retrieve scores.
+### 9. **FileParserFactory**
+- **Role**: Decides which parser to use (CSV, JSON, XML).
+- **Design Patterns**:
+  - **Factory Pattern**: Creates the appropriate file parser based on the file type.
 
-FileLoader loads question data into the game from different file formats.
+### 10. **CategoryStrategy and its implementations (VariableStrategy, ControlStructureStrategy)**
+- **Role**: Provides different strategies for answering and scoring based on the category.
+- **Design Patterns**:
+  - **Strategy Pattern**: Encapsulates different algorithms for answering questions and calculating points.
 
-ProcessMiningLogger logs every event and interaction in the game.
+### 11. **LogEvent**
+- **Role**: Represents a single event in the game (e.g., a player answering a question).
+- **Design Patterns**:
+  - **Memento Pattern**: Stores the state of the game at a specific point in time.
+
+---
+
+## Design Patterns Summary:
+- **Singleton Pattern**: Ensures only one instance of logging (`ProcessLog`).
+- **Factory Pattern**: Used to create file parsers and questions dynamically.
+- **Strategy Pattern**: Allows different algorithms for validating answers and calculating points.
+- **Template Method Pattern**: Defines a standard structure for generating reports, with different format-specific methods.
+- **Composite Pattern**: Used in `Player` to hold multiple `TurnRecord` objects.
+- **Memento Pattern**: Captures the state of a player's turn or a game event for later use.
+
+This design ensures flexibility and reusability of components while keeping the game logic and reporting separate and easy to manage.
