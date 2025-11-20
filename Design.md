@@ -21,7 +21,8 @@
 - **Purpose**: Common report structure with format-specific implementations
 - **Benefit**: Code reuse and consistent report structure
 
-See [DESIGN_PATTERNS.md](DESIGN_PATTERNS.md) for detailed documentation.
+See [Design Patterns](https://github.com/KaveeshRamsarran/COMP3607-Group-12/blob/main/jeopardyproject/Documentation/DESIGN_PATTERNS.md)
+ for detailed documentation.
 
 ## SOLID Principles
 
