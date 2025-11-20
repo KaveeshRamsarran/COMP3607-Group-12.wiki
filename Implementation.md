@@ -36,27 +36,6 @@ java -cp target/classes com.comp3607.JeopardyApp
 ### Option 3: From IDE
 Run the `JeopardyApp.java` main method
 
-## Installation & Setup
-
-Clone the repository:
-
-git clone https://github.com/your-username/jeopardy-game.git
-
-
-Navigate to the project directory:
-
-cd jeopardy-game
-
-
-Build the project using Maven:
-
-mvn clean install
-
-
-Run the game:
-
-mvn exec:java
-
 ## Usage
 
 Follow the on-screen prompts to select the number of players, load the game data, and begin playing.
