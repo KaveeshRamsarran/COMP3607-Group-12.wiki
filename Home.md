@@ -4,7 +4,7 @@
 Team:
 Kaveesh Ramsarran,
 Samuel Soman,
-Adrian Sooknanan,
+Adrian Sooknanan
 
 ## Project Scope
 
