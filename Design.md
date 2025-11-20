@@ -32,7 +32,7 @@ See [SOLID_PRINCIPLES.md](https://github.com/KaveeshRamsarran/COMP3607-Group-12/
 # 3. Class Diagram
 ## Description:
 The class diagram illustrates the structure of the application, showing how classes like GameController, Player, Question, ScoreManager, and FileLoader interact. Key relationships such as inheritance, associations, and dependencies are depicted, highlighting the design patterns implemented in the system.
-<img width="4778" height="540" alt="Untitled diagram-2025-11-19-210427" src="https://github.com/user-attachments/assets/f821aeec-d6bd-4190-850d-28dd9e64fe6e" />
+<img width="4778" height="470" alt="Untitled diagram-2025-11-19-210427" src="https://github.com/user-attachments/assets/f821aeec-d6bd-4190-850d-28dd9e64fe6e" />
 ## Explanation of the Diagram:
 
 GameController: The central class that handles the game flow, controls turns, updates scores, and generates reports/logs.
