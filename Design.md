@@ -1,33 +1,40 @@
 # 2. Design
 ## Design Patterns Implemented
-### 1. Factory Pattern
-Class: FileParserFactory
-Purpose: Creates appropriate file parser based on file type
-Benefit: Encapsulates object creation and allows easy extension
-### 2. Strategy Pattern
-Classes: CategoryStrategy, VariableStrategy, ControlStructureStrategy
-Purpose: Different validation/scoring algorithms for different question categories
-Benefit: Flexible behavior selection at runtime
-### 3. Singleton Pattern
-Class: ProcessLog
-Purpose: Single instance for centralized event logging
-Benefit: Consistent logging across the application
-### 4. Template Method Pattern
-Class: ReportGenerator
-Purpose: Common report structure with format-specific implementations
-Benefit: Code reuse and consistent report structure
 
-See [DESIGN_PATTERNS.md](https://github.com/KaveeshRamsarran/COMP3607-Group-12/blob/main/DESIGN_PATTERNS.md) for detailed documentation.
+### 1. Factory Pattern
+- **Class**: `FileParserFactory`
+- **Purpose**: Creates appropriate file parser based on file type
+- **Benefit**: Encapsulates object creation and allows easy extension
+
+### 2. Strategy Pattern
+- **Classes**: `CategoryStrategy`, `VariableStrategy`, `ControlStructureStrategy`
+- **Purpose**: Different validation/scoring algorithms for different question categories
+- **Benefit**: Flexible behavior selection at runtime
+
+### 3. Singleton Pattern
+- **Class**: `ProcessLog`
+- **Purpose**: Single instance for centralized event logging
+- **Benefit**: Consistent logging across the application
+
+### 4. Template Method Pattern
+- **Class**: `ReportGenerator`
+- **Purpose**: Common report structure with format-specific implementations
+- **Benefit**: Code reuse and consistent report structure
+
+See [DESIGN_PATTERNS.md](DESIGN_PATTERNS.md) for detailed documentation.
 
 ## SOLID Principles
+
 All five SOLID principles are implemented:
 
-### Single Responsibility Principle (SRP): Each class has one clear responsibility
-### Open/Closed Principle (OCP): Extensions through interfaces without modification
-### Liskov Substitution Principle (LSP): Implementations are interchangeable
-### Interface Segregation Principle (ISP): Focused, minimal interfaces
-### Dependency Inversion Principle (DIP): Dependencies on abstractions
-See [SOLID_PRINCIPLES.md](https://github.com/KaveeshRamsarran/COMP3607-Group-12/blob/main/SOLID_PRINCIPLES.md) for detailed explanations.
+1. **Single Responsibility Principle (SRP)**: Each class has one clear responsibility
+2. **Open/Closed Principle (OCP)**: Extensions through interfaces without modification
+3. **Liskov Substitution Principle (LSP)**: Implementations are interchangeable
+4. **Interface Segregation Principle (ISP)**: Focused, minimal interfaces
+5. **Dependency Inversion Principle (DIP)**: Dependencies on abstractions
+
+See [SOLID_PRINCIPLES.md](SOLID_PRINCIPLES.md) for detailed explanations.
+
 
 # 3. Class Diagram
 ## Description:
