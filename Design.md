@@ -34,7 +34,8 @@ All five SOLID principles are implemented:
 4. **Interface Segregation Principle (ISP)**: Focused, minimal interfaces
 5. **Dependency Inversion Principle (DIP)**: Dependencies on abstractions
 
-See [SOLID_PRINCIPLES.md](SOLID_PRINCIPLES.md) for detailed explanations.
+See [SOLID Principles](https://github.com/KaveeshRamsarran/COMP3607-Group-12/blob/main/jeopardyproject/Documentation/SOLID_PRINCIPLES.md)
+ for detailed explanations.
 
 
 # 3. Class Diagram
