@@ -6,8 +6,6 @@
 |--------------------------|-------------------------------------------------------------------------|
 | Project                  | COMP3607 Jeopardy Game – Group 12                                      |
 | Tracking Period          | November 18–22, 2025                                                   |
-| Total AI Interactions    | 30 (Samuel: 14, Kaveesh: 10, Adrian: 6 — as reported by the group)     |
-| Basis for This Report    | Actual GitHub commit history + local (un-pushed) changes               |
 
 ---
 
@@ -40,8 +38,5 @@
 | 23 | Nov 22  | Adrian       | "Found some bugs - quit button doesn't work right and dialog timing is off"                                                                           | Fixed quit button, question dialog timing, score display issues                                                             | "UI Changes/Fixes"                                       | JeopardyAppGUI.java                     |
 | 24 | Nov 22  | Samuel       | "The PDF and DOCX reports don't match the text report - they're missing question details"                                                             | Enhanced all report formats to include question text and given answer                                                       | "jeopardy reports and readme updated"                    | ReportGenerator.java, README.md         |
 | 25 | Nov 22  | Samuel       | "When generating reports, show the user file timestamps and where the files are saved"                                                                | Updated `generateReport()` and `generateProcessLog()` to show file metadata                                                 | Local changes                                            | JeopardyAppGUI.java                     |
-| 26 | Nov 22  | Samuel       | "Create a quick start guide so new users can get up and running fast"                                                                                | Generated quick start guide with step-by-step instructions                                                                  | Local changes                                            | QUICK_START.md                          |
-| 27 | Nov 22  | Samuel       | "Write an executive summary document for the project"                                                                                                | Generated project summary document                                                                                           | Local changes                                            | PROJECT_SUMMARY.md                      |
-| 28 | Nov 22  | Samuel       | "I need comprehensive unit tests for all the major components - at least 20 tests"                                                                   | Created 5 test classes with 22 unit tests covering all components                                                           | Local changes                                            | 5 test classes                          |
-| 29 | Nov 22  | Samuel       | "Help me document how I used AI throughout this project for the assignment"                                                                          | Generated comprehensive AI tracking report                                                                                  | Local changes                                            | AI_PROGRESS_TRACKING.md                 |
-| 30 | Nov 22  | Samuel       | "Create more diverse question categories in the sample data"                                                                                         | Enhanced sample files with additional variety                                                                               | Local changes                                            | Sample data files                       |
+
+
