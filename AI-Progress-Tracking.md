@@ -2,7 +2,6 @@
 **Project:** COMP3607 Jeopardy Game - Group 12  
 **Repository:** https://github.com/KaveeshRamsarran/COMP3607-Group-12  
 **Tracking Period:** November 18-22, 2025  
-**Total AI Interactions:** 25 (Samuel: 11, Kaveesh: 10, Adrian: 4)
 
 ---
 
