@@ -80,7 +80,6 @@ java -cp target/jeopardyproject-1.0-SNAPSHOT.jar com.comp3607.JeopardyApp
 ```
 ```
 
----
 
 ### Entry #4: Core Classes Implementation (Nov 19 - Samuel)
 **Prompt:** "I need to create all the core classes for the Jeopardy game - Question, Player, Game, and implement the design patterns we discussed"
