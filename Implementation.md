@@ -50,6 +50,7 @@ Expected output:
 ```bash
 # Windows PowerShell
 mvn exec:java '-Dexec.mainClass=com.comp3607.JeopardyApp'
+mvn javafx:run
 
 # Linux/Mac/Git Bash
 mvn exec:java -Dexec.mainClass="com.comp3607.JeopardyApp"
