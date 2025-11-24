@@ -1,5 +1,5 @@
 # 4. Implementation
-## 🚀 Quick Start Guide
+## Quick Start Guide
 
 ### Prerequisites
 Before running the game, ensure you have:
@@ -18,7 +18,7 @@ mvn -version
 # Should show: Apache Maven 3.6.x or higher
 ```
 
-## 📦 Setup Instructions
+## Setup Instructions
 
 ### Step 1: Clone the Repository
 ```bash
@@ -60,7 +60,7 @@ mvn exec:java -Dexec.mainClass="com.comp3607.JeopardyApp"
 - Navigate to `src/main/java/com/comp3607/JeopardyApp.java`
 - Right-click and select "Run JeopardyApp.main()"
 
-## 🎮 Complete Game Walkthrough
+## Complete Game Walkthrough
 
 ### Starting the Game
 
@@ -216,7 +216,7 @@ Thank you for playing! Final Scores:
 2. Bob - 400 points
 ```
 
-## 📊 Sample Gameplay Session
+## Sample Gameplay Session
 
 ```
 =======================================
@@ -278,7 +278,7 @@ Turn 2 - Player: Bob (Score: 0)
 - **Apache PDFBox** (PDF report generation)
 - **Apache POI** (DOCX report generation)
 
-## 🎯 Understanding the Output
+## Understanding the Output
 
 ### Generated Files
 
