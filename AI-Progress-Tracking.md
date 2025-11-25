@@ -1,55 +1,30 @@
 # AI Progress Tracking Report
-**Project:** COMP3607 Jeopardy Game - Group 12  
-**Repository:** https://github.com/KaveeshRamsarran/COMP3607-Group-12  
-**Tracking Period:** November 18-22, 2025  
-
 ---
-
 ## Complete AI Usage Table
 
 | # | Date | Group Member | AI Prompt/Request | Code/Documentation Generated | Commit Message | Files Modified |
 |---|------|--------------|-------------------|------------------------------|----------------|----------------|
-| 1 | Nov 18 | Kaveesh | "Help me set up the initial repository with a README for our Jeopardy project" | Generated initial repo setup with basic README | "Initial commit" | README.md |
-| 2 | Nov 18 | Kaveesh | "Can you expand this README? Add sections for features, installation steps, and how to use it" | Expanded README with project overview, features, installation instructions | "Enhance README with comprehensive project details" | README.md |
-| 3 | Nov 19 | Kaveesh | "The markdown looks messy, can you clean it up and make it more organized?" | Improved markdown formatting, added table of contents, better organization | "Format README" | README.md |
-| 4 | Nov 19 | Samuel | "I need to create all the core classes for the Jeopardy game - Question, Player, Game, and implement the design patterns we discussed" | Generated all core classes: Game, Player, Question, strategies, factories, ProcessLog, ReportGenerator | "code implementation for the jeopardy project - initial" | 17 Java classes |
-| 5 | Nov 19 | Samuel | "There's a merge conflict with the remote repo, help me resolve this" | Merged remote changes, resolved conflicts in project files | "Merge remote changes" | Multiple files |
-| 6 | Nov 20 | Kaveesh | "Add a testing section to the README and explain our architecture better" | Added comprehensive testing section, architecture details, SOLID principles | "Completed README" | README.md |
-| 7 | Nov 20 | Samuel | "Need to implement the file parsers for CSV, JSON, and XML. Also update the documentation to match" | Added CSV/JSON/XML parsers, updated all classes with proper implementations | "working code implementation and updated md files" | Java classes, MD files |
-| 8 | Nov 20 | Samuel | "Some of the code quality needs improvement, help me refactor and update the docs" | Enhanced code quality, updated documentation to match implementation | "working code implementation and updated md files" | Java classes, MD files |
-| 10 | Nov 20 | Samuel | "Finalize everything - make sure all features work and docs are accurate" | Finalized all code features, updated all markdown documentation | "code implementation and updated md files" | Java classes, MD files |
-| 11 | Nov 20 | Adrian | "We need documentation files for SOLID principles and design patterns with examples from our code" | Generated SOLID_PRINCIPLES.md, DESIGN_PATTERNS.md, TESTING_GUIDE.md | "documentation" | 3 markdown files |
-| 12 | Nov 20 | Kaveesh | "Upload the sample game data files and configuration" | Added sample game files (CSV/JSON/XML), updated pom.xml | "Add files via upload" | Sample data files |
-| 13 | Nov 20 | Samuel | "The XML and JSON parsers aren't working properly, need to fix them with proper error handling" | Fixed XML/JSON parsers, added JAXB and Jackson implementations | "xml and json working" | FileParserFactory.java |
-| 14 | Nov 20 | Kaveesh | "Code formatting is inconsistent across files, can you standardize it?" | Applied consistent formatting across all Java files | "Formatting" | Java classes |
-| 15 | Nov 20 | Samuel | "The report outputs need better formatting, especially for PDF and DOCX" | Improved TXT/PDF/DOCX report generation with better formatting | "output updated" | ReportGenerator.java |
-| 16 | Nov 20 | Samuel | "Make the README more user-friendly with examples and clearer build instructions" | Added usage examples, clarified build steps, improved navigation | "improved readme" | README.md |
-| 17 | Nov 20 | Samuel | "Need to sync with the main branch before continuing" | Synchronized local and remote repositories | "Merge branch 'main'" | Multiple files |
-| 18 | Nov 20 | Kaveesh | "The game board layout is off and buttons aren't aligned correctly" | Corrected GridPane constraints, fixed button sizing | "UI Fixes" | JeopardyAppGUI.java |
-| 19 | Nov 21 | Samuel | "I want to build a full JavaFX GUI for the game - main menu, game board, timer dialogs, everything" | Implemented complete GUI: menu, game board, dialogs, end screen | "added interactive game ui" | JeopardyAppGUI.java (1131 lines) |
-| 20 | Nov 21 | Kaveesh | "The font is hard to read, can you update it to something cleaner?" | Updated font families, sizes, weights across UI components | "Font Change in GUI" | JeopardyAppGUI.java |
-| 21 | Nov 22 | Adrian | "Found some bugs - quit button doesn't work right and dialog timing is off" | Fixed quit button, question dialog timing, score display issues | "UI Changes/Fixes" | JeopardyAppGUI.java |
-| 22 | Nov 22 | Samuel | "The PDF and DOCX reports don't match the text report - they're missing question details" | Enhanced all report formats to include question text and given answer | "jeopardy reports and readme updated" | ReportGenerator.java, README.md |
-| 23 | Nov 22 | Samuel | "When generating reports, show the user file timestamps and where the files are saved" | Updated generateReport() and generateProcessLog() to show file metadata | Local changes | JeopardyAppGUI.java |
+| 1 | Nov 19 | Samuel | "I need to create all the core classes for the Jeopardy game - Question, Player, Game, and implement the design patterns we discussed" | Generated all core classes: Game, Player, Question, strategies, factories, ProcessLog, ReportGenerator | "code implementation for the jeopardy project - initial" | 17 Java classes |
+| 2 | Nov 19 | Samuel | "There's a merge conflict with the remote repo, help me resolve this" | Merged remote changes, resolved conflicts in project files | "Merge remote changes" | Multiple files |
+| 3 | Nov 20 | Samuel | "Need to implement the file parsers for CSV, JSON, and XML. Also update the documentation to match" | Added CSV/JSON/XML parsers, updated all classes with proper implementations | "working code implementation and updated md files" | Java classes, MD files |
+| 4 | Nov 20 | Samuel | "Some of the code quality needs improvement, help me refactor and update the docs" | Enhanced code quality, updated documentation to match implementation | "working code implementation and updated md files" | Java classes, MD files |
+| 5 | Nov 20 | Samuel | "Finalize everything - make sure all features work and docs are accurate" | Finalized all code features, updated all markdown documentation | "code implementation and updated md files" | Java classes, MD files |
+| 6 | Nov 20 | Adrian | "We need documentation files for SOLID principles and design patterns with examples from our code" | Generated SOLID_PRINCIPLES.md, DESIGN_PATTERNS.md, TESTING_GUIDE.md | "documentation" | 3 markdown files |
+| 7 | Nov 20 | Kaveesh | "Upload the sample game data files and configuration" | Added sample game files (CSV/JSON/XML), updated pom.xml | "Add files via upload" | Sample data files |
+| 8 | Nov 20 | Samuel | "The XML and JSON parsers aren't working properly, need to fix them with proper error handling" | Fixed XML/JSON parsers, added JAXB and Jackson implementations | "xml and json working" | FileParserFactory.java |
+| 9 | Nov 20 | Kaveesh | "Code formatting is inconsistent across files, can you standardize it?" | Applied consistent formatting across all Java files | "Formatting" | Java classes |
+| 10 | Nov 20 | Samuel | "The report outputs need better formatting, especially for PDF and DOCX" | Improved TXT/PDF/DOCX report generation with better formatting | "output updated" | ReportGenerator.java |
+| 11 | Nov 20 | Samuel | "Need to sync with the main branch before continuing" | Synchronized local and remote repositories | "Merge branch 'main'" | Multiple files |
+| 12 | Nov 20 | Kaveesh | "The game board layout is off and buttons aren't aligned correctly" | Corrected GridPane constraints, fixed button sizing | "UI Fixes" | JeopardyAppGUI.java |
+| 13 | Nov 21 | Samuel | "I want to build a full JavaFX GUI for the game - main menu, game board, timer dialogs, everything" | Implemented complete GUI: menu, game board, dialogs, end screen | "added interactive game ui" | JeopardyAppGUI.java (1131 lines) |
+| 14 | Nov 21 | Kaveesh | "The font is hard to read, can you update it to something cleaner?" | Updated font families, sizes, weights across UI components | "Font Change in GUI" | JeopardyAppGUI.java |
+| 15 | Nov 22 | Adrian | "Found some bugs - quit button doesn't work right and dialog timing is off" | Fixed quit button, question dialog timing, score display issues | "UI Changes/Fixes" | JeopardyAppGUI.java |
+| 16 | Nov 22 | Samuel | "When generating reports, show the user file timestamps and where the files are saved" | Updated generateReport() and generateProcessLog() to show file metadata | Local changes | JeopardyAppGUI.java |
 
 ---
 
 ## Key Code Examples Generated by AI
 
-### Entry #2: README Enhancement (Nov 18 - Kaveesh)
-
-#### Prompt
-"Can you expand this README? Add sections for features, installation steps, and how to use it"
-
-#### Generated Documentation Example - Features Section
-```markdown
-## Features
-- ✅ **Dual Interface**: Professional JavaFX GUI (recommended) or CLI
-- ✅ **Smart File Handling**: Supports CSV, JSON, XML with auto-detection
-- ✅ **1-4 Players**: Turn-based gameplay with automatic score tracking
-- ✅ **Complete Reporting**: TXT/PDF/DOCX summaries + process mining CSV log
-- ✅ **Design Excellence**: 4 patterns (Factory, Strategy, Template Method, Singleton) + all 5 SOLID principles
-- ✅ **Quality Assured**: 22 JUnit tests, Maven build, comprehensive documentation
 ```
 
 #### Generated Documentation Example - Installation Section
@@ -242,56 +217,7 @@ public class VariableStrategy implements CategoryStrategy {
 
 ---
 
-### Entry #6: Architecture Documentation (Nov 20 - Kaveesh)
-
-#### Prompt
-"Add a testing section to the README and explain our architecture better"
-
-#### Generated Documentation Example - Architecture Section
-```markdown
-## Architecture
-
-### Design Patterns
-
-#### 1. Factory Pattern (FileParserFactory)
-Creates appropriate parser based on file extension:
-- CSVParser for .csv files
-- JSONParser for .json files  
-- XMLParser for .xml files
-
-#### 2. Strategy Pattern (Answer Validation)
-Interface-based flexible answer matching strategies:
-- CategoryStrategy: Interface defining validation contract
-- VariableStrategy: Exact string matching
-- ControlStructureStrategy: Code structure matching
-
-#### 3. Singleton Pattern (ProcessLog)
-Ensures single event logging instance throughout application lifecycle.
-
-#### 4. Template Method Pattern (ReportGenerator)
-Defines report generation algorithm with format-specific implementations:
-- generateTXTReport()
-- generatePDFReport()
-- generateDOCXReport()
-
-### Testing
-Comprehensive JUnit 5 test coverage:
-- **CategoryStrategyTest:** Answer validation tests
-- **GameTest:** Game mechanics verification
-- **ProcessLogTest:** Event logging tests
-- **QuestionTest:** Data validation tests
-- **ReportGeneratorTest:** Report generation tests
-
-### Running Tests
-```bash
-mvn test
-mvn clean test jacoco:report
-```
-```
-
----
-
-### Entry #9: File Parsers Implementation (Nov 20 - Samuel)
+### Entry #8: File Parsers Implementation (Nov 20 - Samuel)
 
 #### Prompt
 "Need to implement the file parsers for CSV, JSON, and XML. Also update the documentation to match"
@@ -333,7 +259,7 @@ public class FileParserFactory {
 
 ---
 
-### Entry #12: SOLID & Design Patterns Documentation (Nov 20 - Adrian)
+### Entry #6: SOLID & Design Patterns Documentation (Nov 20 - Adrian)
 
 #### Prompt
 "We need documentation files for SOLID principles and design patterns with examples from our code"
@@ -468,69 +394,7 @@ public class ControlStructureStrategy implements CategoryStrategy {
 
 ---
 
-### Entry #13: Sample Data Files (Nov 20 - Kaveesh)
-
-#### Prompt
-"Upload the sample game data files and configuration"
-
-#### Generated Sample Data Example - sample_game_CSV.csv
-```csv
-Category,Value,Question,OptionA,OptionB,OptionC,OptionD,CorrectAnswer
-Variables & Data Types,100,Which of the following declares an integer variable in C++?,int num;,float num;,num int;,integer num;,A
-Variables & Data Types,200,Which data type is used to store a single character?,string,char,bool,text,B
-Control Structures,100,Which statement is used to make a decision?,if,while,for,switch,A
-Control Structures,200,What is the output of: if (5 > 10) cout << 'Hi'; else cout << 'Bye';,Hi,Bye,Error,Nothing,B
-Functions,100,Which keyword is used to define a function returning no value?,return,void,int,empty,B
-Functions,200,What is the purpose of a function parameter?,Store output,Pass data into function,Return value,Stop execution,B
-Arrays,100,Which declares an array of 5 integers?,int arr[5];,array<int> arr;,int arr;,int arr(5);,A
-Arrays,200,What is the index of the first element in a C++ array?,1,0,-1,None,B
-File Handling,100,Which header file is used for file I/O?,fstream,iostream,file,stdio.h,A
-File Handling,200,Which stream is used to write to a file?,ifstream,ofstream,fstream,cout,B
-```
-
-#### Generated Configuration Example - pom.xml dependencies
-```xml
-<dependencies>
-    <!-- JavaFX -->
-    <dependency>
-        <groupId>org.openjfx</groupId>
-        <artifactId>javafx-controls</artifactId>
-        <version>17.0.2</version>
-    </dependency>
-    
-    <!-- CSV Parsing -->
-    <dependency>
-        <groupId>com.opencsv</groupId>
-        <artifactId>opencsv</artifactId>
-        <version>5.7.1</version>
-    </dependency>
-    
-    <!-- JSON Parsing -->
-    <dependency>
-        <groupId>com.fasterxml.jackson.core</groupId>
-        <artifactId>jackson-databind</artifactId>
-        <version>2.15.2</version>
-    </dependency>
-    
-    <!-- PDF Generation -->
-    <dependency>
-        <groupId>org.apache.pdfbox</groupId>
-        <artifactId>pdfbox</artifactId>
-        <version>2.0.29</version>
-    </dependency>
-    
-    <!-- DOCX Generation -->
-    <dependency>
-        <groupId>org.apache.poi</groupId>
-        <artifactId>poi-ooxml</artifactId>
-        <version>5.2.3</version>
-    </dependency>
-</dependencies>
-```
-
----
-
-### Entry #17: Report Generation Enhancement (Nov 20 - Samuel)
+### Entry #10: Report Generation Enhancement (Nov 20 - Samuel)
 
 #### Prompt
 "The report outputs need better formatting, especially for PDF and DOCX"
@@ -601,7 +465,7 @@ public class ReportGenerator {
 
 ---
 
-### Entry #20: UI Layout Fixes (Nov 20 - Kaveesh)
+### Entry #12: UI Layout Fixes (Nov 20 - Kaveesh)
 
 #### Prompt
 "The game board layout is off and buttons aren't aligned correctly"
@@ -647,7 +511,7 @@ private GridPane createGameBoard() {
 
 ---
 
-### Entry #21: JavaFX GUI Implementation (Nov 21 - Samuel)
+### Entry #13: JavaFX GUI Implementation (Nov 21 - Samuel)
 
 #### Prompt
 "I want to build a full JavaFX GUI for the game - main menu, game board, timer dialogs, everything"
@@ -771,7 +635,7 @@ private void showQuestionDialog(Question question, Player currentPlayer) {
 
 ---
 
-### Entry #22: Font Styling Update (Nov 21 - Kaveesh)
+### Entry #14: Font Styling Update (Nov 21 - Kaveesh)
 
 #### Prompt
 "The font is hard to read, can you update it to something cleaner?"
@@ -819,7 +683,7 @@ questionBtn.setStyle("-fx-font-size: 28px; -fx-font-weight: bold; " +
 
 ---
 
-### Entry #23: Bug Fixes (Nov 22 - Adrian)
+### Entry #15: Bug Fixes (Nov 22 - Adrian)
 
 #### Prompt
 "Found some bugs - quit button doesn't work right and dialog timing is off"
@@ -889,85 +753,7 @@ private void showQuestionDialog(Question question, Player currentPlayer) {
 
 ---
 
-### Entry #24: Report Format Standardization (Nov 22 - Samuel)
-
-#### Prompt
-"The PDF and DOCX reports don't match the text report - they're missing question details"
-
-#### Enhanced Code Example - PDF with Full Details
-```java
-public void generatePDFReport(List<Player> players) throws IOException {
-    try (PDDocument document = new PDDocument()) {
-        PDPage page = new PDPage();
-        document.addPage(page);
-        float yPosition = 750;
-        
-        try (PDPageContentStream contentStream = new PDPageContentStream(document, page)) {
-            // Title
-            contentStream.setFont(PDType1Font.HELVETICA_BOLD, 18);
-            contentStream.beginText();
-            contentStream.newLineAtOffset(50, yPosition);
-            contentStream.showText("JEOPARDY GAME SUMMARY REPORT");
-            contentStream.endText();
-            yPosition -= 30;
-            
-            // For each player
-            for (Player player : players) {
-                contentStream.setFont(PDType1Font.HELVETICA_BOLD, 11);
-                contentStream.beginText();
-                contentStream.newLineAtOffset(50, yPosition);
-                contentStream.showText("Player: " + player.getName());
-                contentStream.endText();
-                yPosition -= 18;
-                
-                List<Player.TurnRecord> turns = player.getTurnHistory();
-                for (int i = 0; i < turns.size(); i++) {
-                    Player.TurnRecord turn = turns.get(i);
-                    
-                    // Category
-                    contentStream.beginText();
-                    contentStream.newLineAtOffset(60, yPosition);
-                    contentStream.showText("Category: " + turn.getCategory());
-                    contentStream.endText();
-                    yPosition -= 13;
-                    
-                    // NEW: Question text
-                    String questionText = turn.getQuestionText();
-                    if (questionText.length() > 75) {
-                        questionText = questionText.substring(0, 72) + "...";
-                    }
-                    contentStream.beginText();
-                    contentStream.newLineAtOffset(60, yPosition);
-                    contentStream.showText("Question: " + questionText);
-                    contentStream.endText();
-                    yPosition -= 13;
-                    
-                    // NEW: Given answer
-                    String givenAnswer = turn.getGivenAnswer();
-                    contentStream.beginText();
-                    contentStream.newLineAtOffset(60, yPosition);
-                    contentStream.showText("Given Answer: " + givenAnswer);
-                    contentStream.endText();
-                    yPosition -= 13;
-                    
-                    // Result
-                    contentStream.beginText();
-                    contentStream.newLineAtOffset(60, yPosition);
-                    contentStream.showText("Result: " + 
-                        (turn.isCorrect() ? "CORRECT" : "INCORRECT"));
-                    contentStream.endText();
-                    yPosition -= 20;
-                }
-            }
-        }
-        document.save(REPORTS_DIR + "game_report.pdf");
-    }
-}
-```
-
----
-
-### Entry #25: Report Dialog Enhancement (Nov 22 - Samuel)
+### Entry #16: Report Dialog Enhancement (Nov 22 - Samuel)
 
 #### Prompt
 "When generating reports, show the user file timestamps and where the files are saved"
@@ -1004,4 +790,4 @@ private void generateReport(String format) {
 
 ---
 
-**Note:** All code examples above are actual implementations from the project repository at https://github.com/KaveeshRamsarran/COMP3607-Group-12. Code has been verified against actual source files.
+**Note:** All code examples above are actual implementations from the project repository. Code has been verified against actual source files.
