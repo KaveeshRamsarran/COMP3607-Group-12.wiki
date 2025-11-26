@@ -113,6 +113,4 @@ start docs\index.html
 Copyright © 2025 COMP3607 Group 12. All Rights Reserved.
 
 *Last Updated: November 26, 2025*# JAVADOC API Documentation
-Located in docs\indexhtml
 
-To view: start docs\index.html
