@@ -4,11 +4,11 @@
 
 The complete JavaDoc API documentation for the Jeopardy Game project is hosted on GitHub Pages:
 
-**[🔗 View Live API Documentation](https://KaveeshRamsarran.github.io/COMP3607-Group-12/)**
+**[View Live API Documentation](https://KaveeshRamsarran.github.io/COMP3607-Group-12/)**
 
 ---
 
-## 📦 Package Overview
+## Package Overview
 
 ### Core Package: `com.comp3607`
 Main game logic and application components.
@@ -55,7 +55,7 @@ Design pattern examples and implementations.
 
 ---
 
-## 🎯 Quick Links
+## Quick Links
 
 ### By Feature
 - [Game Management](https://KaveeshRamsarran.github.io/COMP3607-Group-12/com/comp3607/Game.html) - Turn-based gameplay logic
@@ -72,7 +72,7 @@ Design pattern examples and implementations.
 
 ---
 
-## 🔍 Browse Documentation
+## Browse Documentation
 
 - **[All Packages](https://KaveeshRamsarran.github.io/COMP3607-Group-12/allpackages-index.html)** - Complete package listing
 - **[All Classes](https://KaveeshRamsarran.github.io/COMP3607-Group-12/allclasses-index.html)** - Alphabetical class index
@@ -81,17 +81,8 @@ Design pattern examples and implementations.
 
 ---
 
-## 📖 Additional Documentation
 
-For more details about the project architecture:
-- **[README](../README.md)** - Project overview and quick start guide
-- **[DESIGN_PATTERNS.md](../jeopardyproject/Documentation/DESIGN_PATTERNS.md)** - Detailed design pattern explanations
-- **[SOLID_PRINCIPLES.md](../jeopardyproject/Documentation/SOLID_PRINCIPLES.md)** - SOLID principles implementation guide
-- **[TESTING_GUIDE.md](../jeopardyproject/Documentation/TESTING_GUIDE.md)** - Testing strategy and coverage
-
----
-
-## 💻 Generate Documentation Locally
+## Generate Documentation Locally
 
 To generate and view the JavaDoc documentation on your local machine:
 
@@ -107,10 +98,4 @@ start docs\index.html
 ```
 
 ---
-
-## 📝 Copyright
-
-Copyright © 2025 COMP3607 Group 12. All Rights Reserved.
-
-*Last Updated: November 26, 2025*# JAVADOC API Documentation
 
