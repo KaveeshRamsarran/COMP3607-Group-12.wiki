@@ -405,7 +405,7 @@ GAME_001,PLAYER_001,Select Question,2025-11-20T15:30:25,Variables,200,,0
 GAME_001,PLAYER_001,Answer Question,2025-11-20T15:30:30,Variables,200,B,Correct,200
 ```
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Common Issues
 
