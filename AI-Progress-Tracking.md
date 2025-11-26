@@ -20,6 +20,7 @@
 | 14 | Nov 21 | Kaveesh | "The font is hard to read, can you update it to something cleaner?" | Updated font families, sizes, weights across UI components | "Font Change in GUI" | JeopardyAppGUI.java |
 | 15 | Nov 22 | Adrian | "Found some bugs - quit button doesn't work right and dialog timing is off" | Fixed quit button, question dialog timing, score display issues | "UI Changes/Fixes" | JeopardyAppGUI.java |
 | 16 | Nov 22 | Samuel | "When generating reports, show the user file timestamps and where the files are saved" | Updated generateReport() and generateProcessLog() to show file metadata | Local changes | JeopardyAppGUI.java |
+| 17 | Nov 22 | Kaveesh and Samuel | "Help me implement JavaDoc API Documentation" | Added JavaDoc comments, commands and HTML pages | Local changes | docs Folder |
 
 ---
 
