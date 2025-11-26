@@ -2,6 +2,6 @@
 
 You can watch the demo of the Multi-Player Jeopardy Game here:
 
-[text](url)
+[Demo Video](https://youtu.be/21AI_WjKTps?si=1ynDjUPW0eZTsthl)
 
 The demo showcases the full gameplay, including question selection, answering, score updates, and report generation.
